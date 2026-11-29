@@ -1,0 +1,63 @@
+{
+ "run_date": "2026-11-29",
+ "file": "2026-11-29",
+ "kind": "precap",
+ "label": "Sunday, Nov 29, 2026",
+ "window": "Nov 27 to Nov 28",
+ "items": [
+  {
+   "away": "Los Angeles Lakers",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Nov 27",
+   "score": 58,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Contenders",
+    "Luka Doncic played",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Boston Celtics",
+   "date": "Fri, Nov 27",
+   "score": 43,
+   "tags": [
+    "Clutch finish",
+    "Big comeback"
+   ]
+  },
+  {
+   "away": "Miami Heat",
+   "home": "New York Knicks",
+   "date": "Fri, Nov 27",
+   "score": 41,
+   "tags": [
+    "Clutch finish"
+   ]
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Phoenix Suns",
+   "date": "Fri, Nov 27",
+   "score": 38,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Utah Jazz",
+   "date": "Fri, Nov 27",
+   "score": 36,
+   "tags": [
+    "Back and forth",
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  }
+ ]
+}

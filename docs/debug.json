@@ -1,171 +1,310 @@
 [
  {
-  "score": 69,
+  "score": 58,
   "tags": [
    "Clutch finish",
-   "Back and forth",
+   "Big comeback",
    "Contenders",
-   "Monster individual night",
-   "1 key player out",
+   "Luka Doncic played",
    "Victor Wembanyama played"
   ],
   "parts": {
-   "clutch": 0.8226666666666668,
-   "comeback": 0.15,
-   "lead_changes": 1.0,
-   "star": 0.6119999999999999,
-   "favorites": 1.0,
-   "team_quality": 0.7047413793103448,
-   "major_injuries": 0.25
+   "clutch": 0.803,
+   "comeback": 1.0,
+   "lead_changes": 0.2,
+   "star": 0.05999999999999986,
+   "favorites": 0.5679999999999998,
+   "team_quality": 0.8568965517241379,
+   "major_injuries": 0.0
   },
-  "away": "San Antonio Spurs",
-  "home": "Portland Trail Blazers",
-  "date": "Wed, Nov 25"
+  "away": "Los Angeles Lakers",
+  "home": "San Antonio Spurs",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 43,
+  "tags": [
+   "Clutch finish",
+   "Big comeback"
+  ],
+  "parts": {
+   "clutch": 0.9473333333333334,
+   "comeback": 0.85,
+   "lead_changes": 0.3333333333333333,
+   "star": 0.023999999999999914,
+   "favorites": 0.0,
+   "team_quality": 0.60621921182266,
+   "major_injuries": 0.0
+  },
+  "away": "Atlanta Hawks",
+  "home": "Boston Celtics",
+  "date": "Fri, Nov 27"
  },
  {
   "score": 41,
   "tags": [
-   "1 key player out",
-   "LeBron James played"
+   "Clutch finish"
   ],
   "parts": {
-   "clutch": 0.21333333333333335,
-   "comeback": 0.4,
-   "lead_changes": 0.2,
-   "star": 0.31599999999999995,
-   "favorites": 0.7727999999999999,
-   "team_quality": 0.6144636015325672,
-   "major_injuries": 0.16666666666666666
+   "clutch": 0.9180000000000003,
+   "comeback": 0.05,
+   "lead_changes": 0.26666666666666666,
+   "star": 0.027999999999999973,
+   "favorites": 0.4,
+   "team_quality": 0.5646551724137931,
+   "major_injuries": 0.0
   },
   "away": "Miami Heat",
-  "home": "Philadelphia 76ers",
-  "date": "Wed, Nov 25"
+  "home": "New York Knicks",
+  "date": "Fri, Nov 27"
  },
  {
   "score": 38,
   "tags": [
    "Clutch finish",
    "Big comeback",
-   "3 key players out"
-  ],
-  "parts": {
-   "clutch": 0.7141333333333333,
-   "comeback": 0.55,
-   "lead_changes": 0.4,
-   "star": 0.5319999999999999,
-   "favorites": 0.4,
-   "team_quality": 0.521551724137931,
-   "major_injuries": 0.75
-  },
-  "away": "Minnesota Timberwolves",
-  "home": "Oklahoma City Thunder",
-  "date": "Wed, Nov 25"
- },
- {
-  "score": 33,
-  "tags": [
-   "Alperen Sengun played"
-  ],
-  "parts": {
-   "clutch": 0.12599999999999997,
-   "comeback": 0.35,
-   "lead_changes": 0.13333333333333333,
-   "star": 0.12400000000000005,
-   "favorites": 0.6192,
-   "team_quality": 0.5237867177522348,
-   "major_injuries": 0.0
-  },
-  "away": "Phoenix Suns",
-  "home": "Houston Rockets",
-  "date": "Wed, Nov 25"
- },
- {
-  "score": 24,
-  "tags": [
-   "Big comeback",
    "1 key player out"
   ],
   "parts": {
-   "clutch": 0.0,
-   "comeback": 0.55,
-   "lead_changes": 0.26666666666666666,
-   "star": 0.16799999999999998,
-   "favorites": 0.4,
-   "team_quality": 0.4251847290640394,
-   "major_injuries": 0.2
+   "clutch": 0.7053333333333334,
+   "comeback": 1.0,
+   "lead_changes": 0.3333333333333333,
+   "star": 0.5680000000000001,
+   "favorites": 0.0,
+   "team_quality": 0.4396551724137931,
+   "major_injuries": 0.5
   },
-  "away": "Cleveland Cavaliers",
-  "home": "New York Knicks",
-  "date": "Wed, Nov 25"
+  "away": "Dallas Mavericks",
+  "home": "Phoenix Suns",
+  "date": "Fri, Nov 27"
  },
  {
-  "score": 16,
+  "score": 36,
+  "tags": [
+   "Back and forth",
+   "1 key player out",
+   "Nikola Jokic played"
+  ],
+  "parts": {
+   "clutch": 0.4573333333333333,
+   "comeback": 0.3,
+   "lead_changes": 1.0,
+   "star": 0.368,
+   "favorites": 0.49760000000000015,
+   "team_quality": 0.1819444444444444,
+   "major_injuries": 0.3333333333333333
+  },
+  "away": "Denver Nuggets",
+  "home": "Utah Jazz",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 26,
   "tags": [
    "Clutch finish",
-   "Back and forth",
-   "1 key player out"
+   "Big comeback"
   ],
   "parts": {
-   "clutch": 0.9226666666666667,
-   "comeback": 0.4,
-   "lead_changes": 1.0,
-   "star": 0.1480000000000001,
+   "clutch": 0.7653333333333332,
+   "comeback": 0.6,
+   "lead_changes": 0.26666666666666666,
+   "star": 0.09599999999999981,
    "favorites": 0.0,
-   "team_quality": 0.032142857142857154,
-   "major_injuries": 1.0
+   "team_quality": 0.012499999999999997,
+   "major_injuries": 0.0
   },
-  "away": "Chicago Bulls",
-  "home": "Charlotte Hornets",
-  "date": "Wed, Nov 25"
+  "away": "New Orleans Pelicans",
+  "home": "LA Clippers",
+  "date": "Fri, Nov 27"
  },
  {
-  "score": 13,
+  "score": 23,
+  "tags": [
+   "Clutch finish",
+   "Big comeback",
+   "Back and forth",
+   "2 key players out"
+  ],
+  "parts": {
+   "clutch": 0.9553333333333334,
+   "comeback": 0.85,
+   "lead_changes": 0.7333333333333333,
+   "star": 0.0040000000000000565,
+   "favorites": 0.0,
+   "team_quality": 0.07701149425287357,
+   "major_injuries": 0.6666666666666666
+  },
+  "away": "Indiana Pacers",
+  "home": "Chicago Bulls",
+  "date": "Sat, Nov 28"
+ },
+ {
+  "score": 21,
   "tags": [],
   "parts": {
-   "clutch": 0.21333333333333335,
-   "comeback": 0.35,
-   "lead_changes": 0.4666666666666667,
-   "star": 0.04800000000000011,
+   "clutch": 0.4406666666666667,
+   "comeback": 0.1,
+   "lead_changes": 0.06666666666666667,
+   "star": 0.5439999999999998,
    "favorites": 0.0,
    "team_quality": 0.0,
    "major_injuries": 0.0
   },
   "away": "Brooklyn Nets",
-  "home": "Milwaukee Bucks",
-  "date": "Wed, Nov 25"
+  "home": "Charlotte Hornets",
+  "date": "Sat, Nov 28"
  },
  {
-  "score": 5,
-  "tags": [],
+  "score": 20,
+  "tags": [
+   "Contenders",
+   "3 key players out",
+   "Alperen Sengun played"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.4,
+   "lead_changes": 0.06666666666666667,
+   "star": 0.0,
+   "favorites": 0.46240000000000014,
+   "team_quality": 0.7997311827956989,
+   "major_injuries": 0.5
+  },
+  "away": "Philadelphia 76ers",
+  "home": "Houston Rockets",
+  "date": "Sat, Nov 28"
+ },
+ {
+  "score": 17,
+  "tags": [
+   "Big comeback",
+   "Back and forth",
+   "3 key players out"
+  ],
+  "parts": {
+   "clutch": 0.5206666666666666,
+   "comeback": 0.5,
+   "lead_changes": 0.6666666666666666,
+   "star": 0.37999999999999984,
+   "favorites": 0.0,
+   "team_quality": 0.11250000000000002,
+   "major_injuries": 0.75
+  },
+  "away": "Oklahoma City Thunder",
+  "home": "Milwaukee Bucks",
+  "date": "Sat, Nov 28"
+ },
+ {
+  "score": 17,
+  "tags": [
+   "Contenders",
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.2764666666666667,
+   "comeback": 0.2,
+   "lead_changes": 0.26666666666666666,
+   "star": 0.19999999999999984,
+   "favorites": 0.4,
+   "team_quality": 0.7333333333333333,
+   "major_injuries": 1.0
+  },
+  "away": "Memphis Grizzlies",
+  "home": "Minnesota Timberwolves",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 10,
+  "tags": [
+   "2 key players out",
+   "LeBron James played"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.0,
+   "lead_changes": 0.0,
+   "star": 0.0,
+   "favorites": 0.5104,
+   "team_quality": 0.3137931034482758,
+   "major_injuries": 0.3333333333333333
+  },
+  "away": "Philadelphia 76ers",
+  "home": "Indiana Pacers",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 9,
+  "tags": [
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.2,
+   "lead_changes": 0.4,
+   "star": 0.41200000000000003,
+   "favorites": 0.0,
+   "team_quality": 0.05892857142857143,
+   "major_injuries": 0.3333333333333333
+  },
+  "away": "Brooklyn Nets",
+  "home": "Toronto Raptors",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 7,
+  "tags": [
+   "Big comeback",
+   "Back and forth",
+   "2 key players out"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.8,
+   "lead_changes": 0.8666666666666667,
+   "star": 0.0,
+   "favorites": 0.0,
+   "team_quality": 0.19285714285714284,
+   "major_injuries": 0.6666666666666666
+  },
+  "away": "Milwaukee Bucks",
+  "home": "Detroit Pistons",
+  "date": "Fri, Nov 27"
+ },
+ {
+  "score": 0,
+  "tags": [
+   "Back and forth",
+   "2 key players out"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.15,
+   "lead_changes": 0.6666666666666666,
+   "star": 0.0,
+   "favorites": 0.0,
+   "team_quality": 0.17321428571428582,
+   "major_injuries": 0.6666666666666666
+  },
+  "away": "Orlando Magic",
+  "home": "Washington Wizards",
+  "date": "Sat, Nov 28"
+ },
+ {
+  "score": 0,
+  "tags": [
+   "2 key players out"
+  ],
   "parts": {
    "clutch": 0.0,
    "comeback": 0.0,
    "lead_changes": 0.0,
    "star": 0.0,
    "favorites": 0.0,
-   "team_quality": 0.22887931034482756,
-   "major_injuries": 0.0
+   "team_quality": 0.4956896551724139,
+   "major_injuries": 0.6666666666666666
   },
-  "away": "LA Clippers",
-  "home": "Memphis Grizzlies",
-  "date": "Wed, Nov 25"
- },
- {
-  "score": 4,
-  "tags": [
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.15,
-   "lead_changes": 0.13333333333333333,
-   "star": 0.41200000000000003,
-   "favorites": 0.0,
-   "team_quality": 0.1392857142857143,
-   "major_injuries": 0.5
-  },
-  "away": "Sacramento Kings",
-  "home": "Golden State Warriors",
-  "date": "Wed, Nov 25"
+  "away": "Golden State Warriors",
+  "home": "Portland Trail Blazers",
+  "date": "Fri, Nov 27"
  }
 ]

@@ -1,0 +1,66 @@
+{
+ "run_date": "2026-12-02",
+ "file": "2026-12-02",
+ "kind": "precap",
+ "label": "Wednesday, Dec 2, 2026",
+ "window": "Nov 30 to Dec 1",
+ "items": [
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Houston Rockets",
+   "date": "Mon, Nov 30",
+   "score": 51,
+   "tags": [
+    "Contenders",
+    "Luka Doncic played",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "Houston Rockets",
+   "date": "Tue, Dec 1",
+   "score": 46,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "1 key player out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "away": "Memphis Grizzlies",
+   "home": "Philadelphia 76ers",
+   "date": "Tue, Dec 1",
+   "score": 44,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Contenders",
+    "1 key player out",
+    "LeBron James played"
+   ]
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Chicago Bulls",
+   "date": "Tue, Dec 1",
+   "score": 38,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Miami Heat",
+   "date": "Tue, Dec 1",
+   "score": 37,
+   "tags": [
+    "Clutch finish"
+   ]
+  }
+ ]
+}

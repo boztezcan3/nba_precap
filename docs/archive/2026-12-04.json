@@ -1,0 +1,65 @@
+{
+ "run_date": "2026-12-04",
+ "file": "2026-12-04",
+ "kind": "precap",
+ "label": "Friday, Dec 4, 2026",
+ "window": "Dec 2 to Dec 3",
+ "items": [
+  {
+   "away": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans",
+   "date": "Wed, Dec 2",
+   "score": 63,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "San Antonio Spurs",
+   "date": "Wed, Dec 2",
+   "score": 44,
+   "tags": [
+    "Back and forth",
+    "2 key players out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "date": "Thu, Dec 3",
+   "score": 39,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "LA Clippers",
+   "date": "Wed, Dec 2",
+   "score": 35,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "2 key players out"
+   ]
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Dallas Mavericks",
+   "date": "Wed, Dec 2",
+   "score": 31,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "1 key player out"
+   ]
+  }
+ ]
+}

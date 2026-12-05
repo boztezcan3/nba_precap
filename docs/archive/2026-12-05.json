@@ -1,0 +1,60 @@
+{
+ "run_date": "2026-12-05",
+ "file": "2026-12-05",
+ "kind": "precap",
+ "label": "Saturday, Dec 5, 2026",
+ "window": "Dec 3 to Dec 4",
+ "items": [
+  {
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "date": "Fri, Dec 4",
+   "score": 58,
+   "tags": [
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Atlanta Hawks",
+   "date": "Fri, Dec 4",
+   "score": 44,
+   "tags": [
+    "Big comeback",
+    "1 key player out",
+    "LeBron James played"
+   ]
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "date": "Thu, Dec 3",
+   "score": 39,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Portland Trail Blazers",
+   "date": "Thu, Dec 3",
+   "score": 10,
+   "tags": [
+    "Big comeback",
+    "2 key players out"
+   ]
+  },
+  {
+   "away": "Cleveland Cavaliers",
+   "home": "Chicago Bulls",
+   "date": "Thu, Dec 3",
+   "score": 8,
+   "tags": [
+    "Back and forth",
+    "2 key players out"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "run_date": "2026-12-07",
+ "file": "2026-12-07",
+ "kind": "precap",
+ "label": "Monday, Dec 7, 2026",
+ "window": "Dec 5 to Dec 6",
+ "items": [
+  {
+   "away": "Phoenix Suns",
+   "home": "Houston Rockets",
+   "date": "Sun, Dec 6",
+   "score": 44,
+   "tags": [
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "New York Knicks",
+   "date": "Sun, Dec 6",
+   "score": 44,
+   "tags": [
+    "Clutch finish",
+    "Monster individual night"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Oklahoma City Thunder",
+   "date": "Sun, Dec 6",
+   "score": 44,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "2 key players out",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "LA Clippers",
+   "home": "Minnesota Timberwolves",
+   "date": "Sun, Dec 6",
+   "score": 40,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Sacramento Kings",
+   "home": "Denver Nuggets",
+   "date": "Sun, Dec 6",
+   "score": 26,
+   "tags": [
+    "Nikola Jokic played"
+   ]
+  }
+ ]
+}

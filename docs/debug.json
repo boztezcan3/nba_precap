@@ -1,154 +1,98 @@
 [
  {
-  "score": 44,
-  "tags": [
-   "Alperen Sengun played"
-  ],
-  "parts": {
-   "clutch": 0.10666666666666669,
-   "comeback": 0.1,
-   "lead_changes": 0.5333333333333333,
-   "star": 0.4279999999999998,
-   "favorites": 0.8623999999999998,
-   "team_quality": 0.4680397727272728,
-   "major_injuries": 0.0
-  },
-  "away": "Phoenix Suns",
-  "home": "Houston Rockets",
-  "date": "Sun, Dec 6"
- },
- {
-  "score": 44,
+  "score": 46,
   "tags": [
    "Clutch finish",
+   "Back and forth",
    "Monster individual night"
   ],
   "parts": {
-   "clutch": 0.7048000000000001,
-   "comeback": 0.25,
-   "lead_changes": 0.2,
-   "star": 0.6480000000000001,
-   "favorites": 0.4,
-   "team_quality": 0.20075757575757575,
+   "clutch": 0.9213333333333336,
+   "comeback": 0.35,
+   "lead_changes": 0.6666666666666666,
+   "star": 0.7280000000000004,
+   "favorites": 0.0,
+   "team_quality": 0.14108455882352952,
    "major_injuries": 0.0
   },
-  "away": "Washington Wizards",
-  "home": "New York Knicks",
-  "date": "Sun, Dec 6"
+  "away": "Golden State Warriors",
+  "home": "New Orleans Pelicans",
+  "date": "Mon, Dec 7"
  },
  {
-  "score": 44,
+  "score": 34,
   "tags": [
    "Clutch finish",
    "Back and forth",
-   "2 key players out",
-   "Luka Doncic played"
-  ],
-  "parts": {
-   "clutch": 0.8773333333333335,
-   "comeback": 0.35,
-   "lead_changes": 1.0,
-   "star": 0.11599999999999994,
-   "favorites": 0.552,
-   "team_quality": 0.4962121212121213,
-   "major_injuries": 0.5
-  },
-  "away": "Los Angeles Lakers",
-  "home": "Oklahoma City Thunder",
-  "date": "Sun, Dec 6"
- },
- {
-  "score": 40,
-  "tags": [
-   "Clutch finish",
-   "Back and forth",
+   "Monster individual night",
    "1 key player out"
   ],
   "parts": {
-   "clutch": 0.9633333333333332,
-   "comeback": 0.2,
-   "lead_changes": 0.8666666666666667,
-   "star": 0.17999999999999985,
-   "favorites": 0.4,
-   "team_quality": 0.2448529411764706,
-   "major_injuries": 0.3333333333333333
+   "clutch": 0.7154,
+   "comeback": 0.4,
+   "lead_changes": 0.8,
+   "star": 0.8160000000000003,
+   "favorites": 0.0,
+   "team_quality": 0.06562500000000002,
+   "major_injuries": 0.5
   },
-  "away": "LA Clippers",
-  "home": "Minnesota Timberwolves",
-  "date": "Sun, Dec 6"
+  "away": "Charlotte Hornets",
+  "home": "Toronto Raptors",
+  "date": "Mon, Dec 7"
  },
  {
-  "score": 26,
+  "score": 32,
   "tags": [
-   "Nikola Jokic played"
+   "Contenders",
+   "Victor Wembanyama played"
   ],
   "parts": {
-   "clutch": 0.05333333333333332,
+   "clutch": 0.0,
    "comeback": 0.0,
    "lead_changes": 0.0,
-   "star": 0.332,
-   "favorites": 0.7856000000000001,
-   "team_quality": 0.14879032258064515,
+   "star": 0.20799999999999996,
+   "favorites": 0.6864,
+   "team_quality": 0.7107142857142857,
    "major_injuries": 0.0
   },
-  "away": "Sacramento Kings",
-  "home": "Denver Nuggets",
-  "date": "Sun, Dec 6"
+  "away": "San Antonio Spurs",
+  "home": "Memphis Grizzlies",
+  "date": "Tue, Dec 8"
  },
  {
-  "score": 14,
+  "score": 22,
   "tags": [
-   "2 key players out"
-  ],
-  "parts": {
-   "clutch": 0.05333333333333332,
-   "comeback": 0.35,
-   "lead_changes": 0.4666666666666667,
-   "star": 0.4400000000000003,
-   "favorites": 0.0,
-   "team_quality": 0.3075513196480939,
-   "major_injuries": 0.5
-  },
-  "away": "Orlando Magic",
-  "home": "Cleveland Cavaliers",
-  "date": "Sun, Dec 6"
- },
- {
-  "score": 14,
-  "tags": [
-   "Big comeback",
-   "2 key players out"
-  ],
-  "parts": {
-   "clutch": 0.02666666666666666,
-   "comeback": 0.5,
-   "lead_changes": 0.26666666666666666,
-   "star": 0.15200000000000002,
-   "favorites": 0.0,
-   "team_quality": 0.6186079545454546,
-   "major_injuries": 0.5
-  },
-  "away": "Boston Celtics",
-  "home": "Detroit Pistons",
-  "date": "Sat, Dec 5"
- },
- {
-  "score": 9,
-  "tags": [
+   "Back and forth",
    "1 key player out"
   ],
   "parts": {
-   "clutch": 0.02666666666666666,
-   "comeback": 0.4,
-   "lead_changes": 0.13333333333333333,
-   "star": 0.0,
+   "clutch": 0.0,
+   "comeback": 0.35,
+   "lead_changes": 0.9333333333333333,
+   "star": 0.39599999999999996,
    "favorites": 0.0,
-   "team_quality": 0.6488413547237077,
-   "major_injuries": 0.5
+   "team_quality": 0.31273674242424243,
+   "major_injuries": 0.25
   },
-  "away": "Memphis Grizzlies",
-  "home": "Portland Trail Blazers",
-  "date": "Sat, Dec 5"
+  "away": "Miami Heat",
+  "home": "Indiana Pacers",
+  "date": "Mon, Dec 7"
+ },
+ {
+  "score": 20,
+  "tags": [],
+  "parts": {
+   "clutch": 0.02666666666666666,
+   "comeback": 0.1,
+   "lead_changes": 0.06666666666666667,
+   "star": 0.2960000000000001,
+   "favorites": 0.0,
+   "team_quality": 0.5958110516934048,
+   "major_injuries": 0.0
+  },
+  "away": "Boston Celtics",
+  "home": "Atlanta Hawks",
+  "date": "Tue, Dec 8"
  },
  {
   "score": 0,
@@ -157,15 +101,15 @@
   ],
   "parts": {
    "clutch": 0.0,
-   "comeback": 0.4,
-   "lead_changes": 0.4666666666666667,
-   "star": 0.03200000000000003,
+   "comeback": 0.05,
+   "lead_changes": 0.4,
+   "star": 0.007999999999999972,
    "favorites": 0.0,
-   "team_quality": 0.0,
+   "team_quality": 0.08593750000000006,
    "major_injuries": 0.5
   },
-  "away": "Milwaukee Bucks",
-  "home": "Utah Jazz",
-  "date": "Sun, Dec 6"
+  "away": "Brooklyn Nets",
+  "home": "Chicago Bulls",
+  "date": "Mon, Dec 7"
  }
 ]

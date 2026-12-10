@@ -1,0 +1,59 @@
+{
+ "run_date": "2026-12-09",
+ "file": "2026-12-09",
+ "kind": "precap",
+ "label": "Wednesday, Dec 9, 2026",
+ "window": "Dec 7 to Dec 8",
+ "items": [
+  {
+   "away": "Golden State Warriors",
+   "home": "New Orleans Pelicans",
+   "date": "Mon, Dec 7",
+   "score": 46,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "Monster individual night"
+   ]
+  },
+  {
+   "away": "Charlotte Hornets",
+   "home": "Toronto Raptors",
+   "date": "Mon, Dec 7",
+   "score": 34,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "Monster individual night",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "date": "Tue, Dec 8",
+   "score": 32,
+   "tags": [
+    "Contenders",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Miami Heat",
+   "home": "Indiana Pacers",
+   "date": "Mon, Dec 7",
+   "score": 22,
+   "tags": [
+    "Back and forth",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "date": "Tue, Dec 8",
+   "score": 20,
+   "tags": []
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "run_date": "2026-12-12",
+ "file": "2026-12-12",
+ "kind": "precap",
+ "label": "Saturday, Dec 12, 2026",
+ "window": "Dec 10 to Dec 11",
+ "items": [
+  {
+   "away": "Indiana Pacers",
+   "home": "Washington Wizards",
+   "date": "Thu, Dec 10",
+   "score": 43,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Charlotte Hornets",
+   "date": "Thu, Dec 10",
+   "score": 40,
+   "tags": [
+    "Big comeback",
+    "Monster individual night"
+   ]
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "home": "Brooklyn Nets",
+   "date": "Thu, Dec 10",
+   "score": 37,
+   "tags": [
+    "Overtime",
+    "Clutch finish",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "home": "Sacramento Kings",
+   "date": "Thu, Dec 10",
+   "score": 36,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Boston Celtics",
+   "date": "Fri, Dec 11",
+   "score": 31,
+   "tags": [
+    "Victor Wembanyama played"
+   ]
+  }
+ ]
+}

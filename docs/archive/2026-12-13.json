@@ -1,0 +1,56 @@
+{
+ "run_date": "2026-12-13",
+ "file": "2026-12-13",
+ "kind": "precap",
+ "label": "Sunday, Dec 13, 2026",
+ "window": "Dec 11 to Dec 12",
+ "items": [
+  {
+   "away": "New York Knicks",
+   "home": "Miami Heat",
+   "date": "Sat, Dec 12",
+   "score": 33,
+   "tags": [
+    "Clutch finish"
+   ]
+  },
+  {
+   "away": "Charlotte Hornets",
+   "home": "Washington Wizards",
+   "date": "Sat, Dec 12",
+   "score": 32,
+   "tags": [
+    "Clutch finish",
+    "Big comeback"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Boston Celtics",
+   "date": "Fri, Dec 11",
+   "score": 31,
+   "tags": [
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Cleveland Cavaliers",
+   "date": "Sat, Dec 12",
+   "score": 25,
+   "tags": [
+    "Big comeback"
+   ]
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Portland Trail Blazers",
+   "date": "Sat, Dec 12",
+   "score": 22,
+   "tags": [
+    "Big comeback",
+    "1 key player out"
+   ]
+  }
+ ]
+}

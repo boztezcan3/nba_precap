@@ -1,0 +1,63 @@
+{
+ "run_date": "2026-12-16",
+ "file": "2026-12-16",
+ "kind": "precap",
+ "label": "Wednesday, Dec 16, 2026",
+ "window": "Dec 14 to Dec 15",
+ "items": [
+  {
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "date": "Tue, Dec 15",
+   "score": 59,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Miami Heat",
+   "home": "Chicago Bulls",
+   "date": "Mon, Dec 14",
+   "score": 41,
+   "tags": [
+    "Clutch finish",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "Memphis Grizzlies",
+   "date": "Mon, Dec 14",
+   "score": 41,
+   "tags": [
+    "Back and forth",
+    "Monster individual night"
+   ]
+  },
+  {
+   "away": "New York Knicks",
+   "home": "Houston Rockets",
+   "date": "Mon, Dec 14",
+   "score": 38,
+   "tags": [
+    "Clutch finish",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Brooklyn Nets",
+   "home": "Detroit Pistons",
+   "date": "Mon, Dec 14",
+   "score": 26,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "2 key players out"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "run_date": "2026-12-17",
+ "file": "2026-12-17",
+ "kind": "precap",
+ "label": "Thursday, Dec 17, 2026",
+ "window": "Dec 15 to Dec 16",
+ "items": [
+  {
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "date": "Tue, Dec 15",
+   "score": 59,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves",
+   "date": "Wed, Dec 16",
+   "score": 52,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "Contenders",
+    "1 key player out",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "New York Knicks",
+   "home": "New Orleans Pelicans",
+   "date": "Wed, Dec 16",
+   "score": 43,
+   "tags": [
+    "Clutch finish",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Miami Heat",
+   "home": "Memphis Grizzlies",
+   "date": "Wed, Dec 16",
+   "score": 39,
+   "tags": [
+    "Clutch finish",
+    "Big comeback"
+   ]
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Boston Celtics",
+   "date": "Wed, Dec 16",
+   "score": 36,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out"
+   ]
+  }
+ ]
+}

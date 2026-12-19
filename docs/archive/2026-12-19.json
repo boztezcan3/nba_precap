@@ -1,0 +1,67 @@
+{
+ "run_date": "2026-12-19",
+ "file": "2026-12-19",
+ "kind": "precap",
+ "label": "Saturday, Dec 19, 2026",
+ "window": "Dec 17 to Dec 18",
+ "items": [
+  {
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Dec 18",
+   "score": 54,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers",
+   "date": "Thu, Dec 17",
+   "score": 49,
+   "tags": [
+    "Clutch finish",
+    "1 key player out",
+    "LeBron James played"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves",
+   "date": "Fri, Dec 18",
+   "score": 47,
+   "tags": [
+    "Big comeback",
+    "Contenders",
+    "1 key player out",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "Atlanta Hawks",
+   "home": "Denver Nuggets",
+   "date": "Thu, Dec 17",
+   "score": 35,
+   "tags": [
+    "Big comeback",
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  },
+  {
+   "away": "Orlando Magic",
+   "home": "Brooklyn Nets",
+   "date": "Fri, Dec 18",
+   "score": 30,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "1 key player out"
+   ]
+  }
+ ]
+}

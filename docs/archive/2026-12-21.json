@@ -1,0 +1,69 @@
+{
+ "run_date": "2026-12-21",
+ "file": "2026-12-21",
+ "kind": "precap",
+ "label": "Monday, Dec 21, 2026",
+ "window": "Dec 19 to Dec 20",
+ "items": [
+  {
+   "away": "Houston Rockets",
+   "home": "Toronto Raptors",
+   "date": "Sun, Dec 20",
+   "score": 52,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "2 key players out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "Denver Nuggets",
+   "date": "Sat, Dec 19",
+   "score": 43,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  },
+  {
+   "away": "Detroit Pistons",
+   "home": "Boston Celtics",
+   "date": "Sun, Dec 20",
+   "score": 40,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "2 key players out"
+   ]
+  },
+  {
+   "away": "Utah Jazz",
+   "home": "Cleveland Cavaliers",
+   "date": "Sun, Dec 20",
+   "score": 32,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth"
+   ]
+  },
+  {
+   "away": "Washington Wizards",
+   "home": "Brooklyn Nets",
+   "date": "Sun, Dec 20",
+   "score": 31,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "run_date": "2026-12-21",
+ "file": "monthly-2026-12-21",
+ "kind": "monthly",
+ "label": "Monthly digest: Monday, Dec 21, 2026",
+ "window": "Nov 21 to Dec 20",
+ "items": [
+  {
+   "away": "San Antonio Spurs",
+   "home": "Portland Trail Blazers",
+   "date": "Wed, Nov 25",
+   "score": 69,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "Contenders",
+    "Monster individual night",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "LA Clippers",
+   "home": "San Antonio Spurs",
+   "date": "Sun, Dec 13",
+   "score": 67,
+   "tags": [
+    "Overtime",
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans",
+   "date": "Wed, Dec 2",
+   "score": 63,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "date": "Tue, Dec 15",
+   "score": 59,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Chicago Bulls",
+   "date": "Sun, Nov 22",
+   "score": 59,
+   "tags": [
+    "Overtime",
+    "Clutch finish",
+    "Back and forth",
+    "Monster individual night",
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "date": "Fri, Dec 4",
+   "score": 58,
+   "tags": [
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Los Angeles Lakers",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Nov 27",
+   "score": 58,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Contenders",
+    "Luka Doncic played",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Boston Celtics",
+   "home": "San Antonio Spurs",
+   "date": "Sun, Nov 29",
+   "score": 57,
+   "tags": [
+    "Monster individual night",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Milwaukee Bucks",
+   "home": "Philadelphia 76ers",
+   "date": "Sat, Nov 21",
+   "score": 55,
+   "tags": [
+    "Back and forth",
+    "Monster individual night",
+    "1 key player out",
+    "LeBron James played"
+   ]
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Dec 18",
+   "score": 54,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  }
+ ]
+}

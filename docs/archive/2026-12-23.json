@@ -1,0 +1,60 @@
+{
+ "run_date": "2026-12-23",
+ "file": "2026-12-23",
+ "kind": "precap",
+ "label": "Wednesday, Dec 23, 2026",
+ "window": "Dec 21 to Dec 22",
+ "items": [
+  {
+   "away": "Indiana Pacers",
+   "home": "Los Angeles Lakers",
+   "date": "Mon, Dec 21",
+   "score": 48,
+   "tags": [
+    "Clutch finish",
+    "1 key player out",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "Phoenix Suns",
+   "home": "Minnesota Timberwolves",
+   "date": "Mon, Dec 21",
+   "score": 36,
+   "tags": [
+    "Clutch finish",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Chicago Bulls",
+   "home": "Miami Heat",
+   "date": "Mon, Dec 21",
+   "score": 35,
+   "tags": [
+    "Clutch finish"
+   ]
+  },
+  {
+   "away": "Toronto Raptors",
+   "home": "Washington Wizards",
+   "date": "Tue, Dec 22",
+   "score": 22,
+   "tags": [
+    "Clutch finish",
+    "2 key players out"
+   ]
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "home": "Charlotte Hornets",
+   "date": "Mon, Dec 21",
+   "score": 22,
+   "tags": [
+    "Big comeback",
+    "1 key player out",
+    "LeBron James played"
+   ]
+  }
+ ]
+}

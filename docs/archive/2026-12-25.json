@@ -1,0 +1,63 @@
+{
+ "run_date": "2026-12-25",
+ "file": "2026-12-25",
+ "kind": "precap",
+ "label": "Friday, Dec 25, 2026",
+ "window": "Dec 23 to Dec 24",
+ "items": [
+  {
+   "away": "Portland Trail Blazers",
+   "home": "Boston Celtics",
+   "date": "Wed, Dec 23",
+   "score": 42,
+   "tags": [
+    "Overtime",
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "Denver Nuggets",
+   "home": "Los Angeles Lakers",
+   "date": "Wed, Dec 23",
+   "score": 40,
+   "tags": [
+    "Big comeback",
+    "Nikola Jokic played",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "away": "Dallas Mavericks",
+   "home": "Sacramento Kings",
+   "date": "Wed, Dec 23",
+   "score": 33,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "Monster individual night",
+    "1 key player out"
+   ]
+  },
+  {
+   "away": "San Antonio Spurs",
+   "home": "Brooklyn Nets",
+   "date": "Wed, Dec 23",
+   "score": 27,
+   "tags": [
+    "Big comeback",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "away": "Golden State Warriors",
+   "home": "LA Clippers",
+   "date": "Wed, Dec 23",
+   "score": 23,
+   "tags": []
+  }
+ ]
+}

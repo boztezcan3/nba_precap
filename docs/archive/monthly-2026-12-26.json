@@ -1,0 +1,135 @@
+{
+ "run_date": "2026-12-26",
+ "file": "monthly-2026-12-26",
+ "kind": "monthly",
+ "label": "Monthly digest: Saturday, Dec 26, 2026",
+ "window": "Nov 26 to Dec 25",
+ "items": [
+  {
+   "id": "401910102",
+   "away": "LA Clippers",
+   "home": "San Antonio Spurs",
+   "date": "Sun, Dec 13",
+   "score": 71,
+   "tags": [
+    "Overtime",
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401910081",
+   "away": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans",
+   "date": "Wed, Dec 2",
+   "score": 67,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Monster individual night",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "id": "401909333",
+   "away": "Los Angeles Lakers",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Nov 27",
+   "score": 62,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Contenders",
+    "Luka Doncic played",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401909451",
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "date": "Fri, Dec 4",
+   "score": 61,
+   "tags": [
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401910115",
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "date": "Tue, Dec 15",
+   "score": 60,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401910052",
+   "away": "Boston Celtics",
+   "home": "San Antonio Spurs",
+   "date": "Sun, Nov 29",
+   "score": 60,
+   "tags": [
+    "Monster individual night",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401909097",
+   "away": "San Antonio Spurs",
+   "home": "New York Knicks",
+   "date": "Fri, Dec 25",
+   "score": 57,
+   "tags": [
+    "Clutch finish",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401910051",
+   "away": "Los Angeles Lakers",
+   "home": "Memphis Grizzlies",
+   "date": "Sun, Nov 29",
+   "score": 55,
+   "tags": [
+    "Contenders",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "id": "401910150",
+   "away": "Houston Rockets",
+   "home": "Toronto Raptors",
+   "date": "Sun, Dec 20",
+   "score": 54,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "2 key players out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "id": "401910144",
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs",
+   "date": "Fri, Dec 18",
+   "score": 54,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  }
+ ]
+}

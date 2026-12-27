@@ -12,6 +12,7 @@ on:
           - precap     # the normal 2-day top 5
           - monthly    # 30-day digest, top 10 (saved under Past precaps)
           - watched    # just rebuild the Watched page from data/ratings.json
+          - season     # backfill: score every game since Oct 1 (slow, run once), then rebuild Watched
   issues:
     types: [opened]          # a rating tap on the site opens an issue titled "RATE <gameId> <1-10>"
 permissions:
@@ -29,7 +30,7 @@ jobs:
       github.event_name != 'issues' ||
       (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'RATE '))
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,6 +45,7 @@ jobs:
           if [ "$EVENT" = "issues" ]; then python build.py --rate-from-title "$ISSUE_TITLE"
           elif [ "$MODE" = "monthly" ]; then python build.py --monthly
           elif [ "$MODE" = "watched" ]; then python build.py --watched
+          elif [ "$MODE" = "season" ]; then python build.py --season
           else python build.py; fi
       - name: Commit changes
         run: |

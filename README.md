@@ -31,3 +31,7 @@ Settings > Pages > Source must be **GitHub Actions** (not "Deploy from a branch"
 - Only issues opened by the repo owner with a title starting `RATE ` are accepted.
 - Actions > Update watchlist > Run workflow > mode `watched` rebuilds the page from `data/ratings.json` (e.g. after editing it by hand).
 - Highlights are calculated per game and shown on the Watched page, but they are not part of the watch score.
+
+## Season backfill
+Run mode `season` once to score every regular-season game since Oct 1 that isn't saved yet (skips known games). The Watched
+page's "rate another game" list then shows the top 100 unrated games of the season by watch score.

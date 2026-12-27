@@ -17,6 +17,7 @@ DAYS_BACK = 2          # window: this many ET days before today
 TOP_N = 5
 MONTHLY_DAYS = 30      # manual "--monthly" digest: window and list size
 MONTHLY_TOP_N = 10
+RATE_LIST_SIZE = 100   # Watched page: "rate another game" list = top N unrated games of the season by watch score
 SHOW_REASONS = True    # tags like "Comeback" / "Clutch finish" (mild hints, no winners/scores)
 
 FAV_PLAYERS = ["Luka Doncic", "Victor Wembanyama", "Nikola Jokic", "LeBron James", "Alperen Sengun"]
@@ -399,13 +400,18 @@ def pearson(xs, ys):
     return None if sx == 0 or sy == 0 else sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / (sx * sy)
 
 
+def season_start(today):
+    """Oct 1 of the current NBA season (rolls over automatically each October)."""
+    return today.replace(year=today.year if today.month >= 10 else today.year - 1, month=10, day=1)
+
+
 def finished_games(days_back):
     today = datetime.now(ET).date()
     out = {}
     for i in range(1, days_back + 1):
         day = (today - timedelta(days=i)).strftime("%Y%m%d")
         for ev in get(f"{BASE}/scoreboard?dates={day}&limit=100").get("events", []):
-            if ev["status"]["type"].get("completed"):
+            if ev["status"]["type"].get("completed") and (ev.get("season") or {}).get("type") != 1:  # skip preseason
                 out[ev["id"]] = ev
     return list(out.values())
 
@@ -505,6 +511,29 @@ def save_archive(top, window, today, kind="precap"):
     Path("docs/past.html").write_text(render_past(entries), encoding="utf-8")
 
 
+def backfill_season():
+    """Score every finished game since the season started that isn't saved yet (skips known games)."""
+    today = datetime.now(ET).date()
+    games = finished_games((today - season_start(today)).days)
+    known = load_json(DATA / "games.json", {})
+    todo = [ev for ev in games if str(ev["id"]) not in known]
+    print(f"{len(games)} games this season, {len(todo)} not scored yet")
+    batch, done = [], 0
+    for ev in todo:
+        try:
+            r = score_game(ev)
+        except Exception as e:
+            print(f"skip {ev.get('id')}: {e!r}", file=sys.stderr)
+            continue
+        if r:
+            batch.append(r)
+        if len(batch) >= 40:  # save as we go so a timeout doesn't lose everything
+            record_games(batch); done += len(batch); batch = []
+    if batch:
+        record_games(batch); done += len(batch)
+    print(f"scored and saved {done} games")
+
+
 def build_watched():
     games = load_json(DATA / "games.json", {})
     ratings = load_json(DATA / "ratings.json", {})
@@ -548,11 +577,13 @@ def build_watched():
 {rate_links(g['id'], 'Change rating')}</div>
 <div class="score" aria-label="Watch score {g['score']}"><b>{g['score']}</b><small>watch score</small></div></article>""")
     rated = set(ratings)
-    recent = sorted((g for g in games.values() if g["id"] not in rated), key=lambda g: g["iso"], reverse=True)[:60]
-    more = "".join(f"<p><b>{html.escape(g['date'])}</b>: {html.escape(g['away'])} at {html.escape(g['home'])}"
-                   f"{rate_links(g['id'], 'Rate')}</p>" for g in recent)
-    extra = (f"<details class='rate'><summary>Rate another game I watched ({len(recent)} recent)</summary>{more}</details>"
-             if recent else "")
+    start = season_start(datetime.now(ET).date()).isoformat()
+    recent = sorted((g for g in games.values() if g["id"] not in rated and g["iso"] >= start),
+                    key=lambda g: g["score"], reverse=True)[:RATE_LIST_SIZE]
+    more = "".join(f"<p><b>{g['score']}</b> &middot; {html.escape(g['date'])}: {html.escape(g['away'])} at "
+                   f"{html.escape(g['home'])}{rate_links(g['id'], 'Rate')}</p>" for g in recent)
+    extra = (f"<details class='rate'><summary>Rate another game I watched (top {len(recent)} unrated games this season, "
+             f"by watch score)</summary>{more}</details>" if recent else "")
     body = f"<div class='stats'>{stats}</div>" + "\n".join(cards) + extra
     nav = '<a href="index.html">&larr; Latest</a><a href="past.html">Past precaps</a>'
     Path("docs/watched.html").write_text(
@@ -595,11 +626,15 @@ def main(monthly=False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--monthly", action="store_true", help="30-day digest, top 10, saved to the archive only")
+    ap.add_argument("--season", action="store_true", help="backfill: score every game since Oct 1 not saved yet")
     ap.add_argument("--watched", action="store_true", help="rebuild the Watched page from data/ratings.json")
     ap.add_argument("--rate-from-title", metavar="TITLE", help="apply 'RATE <gameId> <0-10>' and rebuild Watched")
     args = ap.parse_args()
     if args.rate_from_title is not None:
         apply_rating(args.rate_from_title)
+        build_watched()
+    elif args.season:
+        backfill_season()
         build_watched()
     elif args.watched:
         build_watched()

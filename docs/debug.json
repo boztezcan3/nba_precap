@@ -50,6 +50,33 @@
   "date": "Fri, Dec 25"
  },
  {
+  "id": "401910193",
+  "iso": "2026-12-26",
+  "score": 36,
+  "tags": [
+   "Clutch finish",
+   "Big comeback",
+   "Monster individual night",
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.7050666666666667,
+   "comeback": 0.7,
+   "lead_changes": 0.4,
+   "star": 0.7040000000000006,
+   "favorites": 0.0,
+   "team_quality": 0.42865853658536585,
+   "highlights": 1.0,
+   "major_injuries": 0.5,
+   "highlight_points": 27.0,
+   "key_out": 1,
+   "key_total": 2
+  },
+  "away": "Phoenix Suns",
+  "home": "Dallas Mavericks",
+  "date": "Sat, Dec 26"
+ },
+ {
   "id": "401909099",
   "iso": "2026-12-25",
   "score": 35,
@@ -75,6 +102,31 @@
   "away": "Philadelphia 76ers",
   "home": "Los Angeles Lakers",
   "date": "Fri, Dec 25"
+ },
+ {
+  "id": "401910190",
+  "iso": "2026-12-26",
+  "score": 29,
+  "tags": [
+   "Clutch finish",
+   "Back and forth"
+  ],
+  "parts": {
+   "clutch": 0.888,
+   "comeback": 0.15,
+   "lead_changes": 0.9333333333333333,
+   "star": 0.19200000000000003,
+   "favorites": 0.0,
+   "team_quality": 0.04847560975609756,
+   "highlights": 1.0,
+   "major_injuries": 0.0,
+   "highlight_points": 17.0,
+   "key_out": 0,
+   "key_total": 1
+  },
+  "away": "New Orleans Pelicans",
+  "home": "Brooklyn Nets",
+  "date": "Sat, Dec 26"
  },
  {
   "id": "401909100",
@@ -125,5 +177,155 @@
   "away": "Miami Heat",
   "home": "Boston Celtics",
   "date": "Fri, Dec 25"
+ },
+ {
+  "id": "401910188",
+  "iso": "2026-12-26",
+  "score": 17,
+  "tags": [
+   "Clutch finish",
+   "Back and forth",
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.8753333333333331,
+   "comeback": 0.45,
+   "lead_changes": 1.0,
+   "star": 0.21600000000000008,
+   "favorites": 0.0,
+   "team_quality": 0.29999999999999993,
+   "highlights": 0.9166666666666666,
+   "major_injuries": 1.0,
+   "highlight_points": 11.0,
+   "key_out": 1,
+   "key_total": 1
+  },
+  "away": "Charlotte Hornets",
+  "home": "Atlanta Hawks",
+  "date": "Sat, Dec 26"
+ },
+ {
+  "id": "401910192",
+  "iso": "2026-12-26",
+  "score": 13,
+  "tags": [
+   "Clutch finish",
+   "Back and forth",
+   "2 key players out"
+  ],
+  "parts": {
+   "clutch": 0.6806,
+   "comeback": 0.25,
+   "lead_changes": 0.6,
+   "star": 0.04000000000000014,
+   "favorites": 0.0,
+   "team_quality": 0.3140243902439025,
+   "highlights": 1.0,
+   "major_injuries": 0.6666666666666666,
+   "highlight_points": 23.5,
+   "key_out": 2,
+   "key_total": 3
+  },
+  "away": "Detroit Pistons",
+  "home": "Chicago Bulls",
+  "date": "Sat, Dec 26"
+ },
+ {
+  "id": "401910189",
+  "iso": "2026-12-26",
+  "score": 9,
+  "tags": [
+   "Clutch finish",
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.6833333333333332,
+   "comeback": 0.0,
+   "lead_changes": 0.0,
+   "star": 0.0,
+   "favorites": 0.0,
+   "team_quality": 0.08506097560975612,
+   "highlights": 1.0,
+   "major_injuries": 0.3333333333333333,
+   "highlight_points": 23.5,
+   "key_out": 1,
+   "key_total": 3
+  },
+  "away": "Indiana Pacers",
+  "home": "Utah Jazz",
+  "date": "Sat, Dec 26"
+ },
+ {
+  "id": "401910187",
+  "iso": "2026-12-26",
+  "score": 2,
+  "tags": [
+   "2 key players out"
+  ],
+  "parts": {
+   "clutch": 0.13333333333333336,
+   "comeback": 0.1,
+   "lead_changes": 0.06666666666666667,
+   "star": 0.18799999999999997,
+   "favorites": 0.0,
+   "team_quality": 0.23577235772357732,
+   "highlights": 1.0,
+   "major_injuries": 0.5,
+   "highlight_points": 46.0,
+   "key_out": 2,
+   "key_total": 4
+  },
+  "away": "Portland Trail Blazers",
+  "home": "Washington Wizards",
+  "date": "Sat, Dec 26"
+ },
+ {
+  "id": "401910191",
+  "iso": "2026-12-26",
+  "score": 0,
+  "tags": [
+   "Big comeback",
+   "3 key players out"
+  ],
+  "parts": {
+   "clutch": 0.13333333333333336,
+   "comeback": 0.65,
+   "lead_changes": 0.26666666666666666,
+   "star": 0.16400000000000006,
+   "favorites": 0.0,
+   "team_quality": 0.24435975609756103,
+   "highlights": 1.0,
+   "major_injuries": 1.0,
+   "highlight_points": 18.0,
+   "key_out": 3,
+   "key_total": 3
+  },
+  "away": "Toronto Raptors",
+  "home": "Orlando Magic",
+  "date": "Sat, Dec 26"
+ },
+ {
+  "id": "401910194",
+  "iso": "2026-12-26",
+  "score": 0,
+  "tags": [
+   "1 key player out"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.05,
+   "lead_changes": 0.2,
+   "star": 0.19599999999999995,
+   "favorites": 0.0,
+   "team_quality": 0.20843023255813953,
+   "highlights": 1.0,
+   "major_injuries": 0.5,
+   "highlight_points": 24.0,
+   "key_out": 1,
+   "key_total": 2
+  },
+  "away": "Memphis Grizzlies",
+  "home": "LA Clippers",
+  "date": "Sat, Dec 26"
  }
 ]

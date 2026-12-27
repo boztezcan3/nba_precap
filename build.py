@@ -5,7 +5,7 @@ Pulls finished games from the last DAYS_BACK days from ESPN's public JSON feeds,
 scores each one on YOUR criteria, and writes docs/index.html with the top TOP_N.
 No scores, winners or box-score links ever reach the page.
 """
-import argparse, html, json, os, sys, time, unicodedata
+import argparse, html, json, os, re, sys, time, unicodedata, math
 from pathlib import Path
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -20,15 +20,15 @@ MONTHLY_TOP_N = 10
 SHOW_REASONS = True    # tags like "Comeback" / "Clutch finish" (mild hints, no winners/scores)
 
 FAV_PLAYERS = ["Luka Doncic", "Victor Wembanyama", "Nikola Jokic", "LeBron James", "Alperen Sengun"]
-FAV_TEAMS = ["NY","MIN"]         # ESPN abbreviations, e.g. ["LAL", "SA", "DEN"] (Spurs = SA, Knicks = NY)
+FAV_TEAMS = []         # ESPN abbreviations, e.g. ["LAL", "SA", "DEN"] (Spurs = SA, Knicks = NY)
 
 # Weights add up to 100. Tune to taste.
 WEIGHTS = {
     "clutch": 20,      # tight game in the last 5 min of regulation / OT
     "comeback": 10,    # winner overcame a big deficit
-    "lead_changes": 10,
+    "lead_changes": 5,
     "star": 20,        # best individual game score of anyone
-    "favorites": 20,   # your players / teams played, and played well
+    "favorites": 25,   # your players / teams played, and played well
     "team_quality": 20,  # how good the two teams are (win %, early-season shrunk toward .500)
 }
 # Subtracted from the total: INJURY_PENALTY * (major players who didn't play / major players on the two rosters)
@@ -50,6 +50,8 @@ MAJOR_PLAYERS = [
 ]
 # ─────────────────────────────────────────────────────────────────
 
+REPO = os.environ.get("GITHUB_REPOSITORY", "boztezcan3/nba_precap")
+DATA = Path("data")                      # every scored game + your ratings (committed by the workflow)
 ET = ZoneInfo("America/New_York")
 # ESPN's public JSON (NBA.com blocks GitHub's servers, ESPN doesn't)
 BASE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
@@ -149,6 +151,68 @@ def analyze_pbp(plays, home_won):
     }
 
 
+HIGHLIGHT_CAP = 12  # highlight points that earn the full factor
+
+
+def analyze_highlights(plays):
+    """Estimate highlight-worthiness from ESPN play text. Returns (0-1 score, raw points).
+
+    Weights (tune freely): dunk 1, alley-oop +1, block 1, three from 28+ ft 1.5, clutch three 2,
+    go-ahead/tying shot in the last 10s of Q4/OT 4, unanswered run of 12+ points 1.5.
+    """
+    pts = 0.0
+    run_team, run_pts = None, 0
+    prev_h = prev_a = 0
+    margin_before = 0
+    for pl in plays:
+        text = (pl.get("text") or "").lower()
+        ptype = ((pl.get("type") or {}).get("text") or "").lower()
+        p = int((pl.get("period") or {}).get("number") or 0)
+        t = clock_seconds((pl.get("clock") or {}).get("displayValue"))
+        h, a = pl.get("homeScore"), pl.get("awayScore")
+        scoring = bool(pl.get("scoringPlay"))
+        if "dunk" in text or "dunk" in ptype:
+            if scoring:
+                pts += 1
+                if "alley" in text:
+                    pts += 1
+        if " blocks " in text or ptype == "block":
+            pts += 1
+        if scoring and ("three point" in text or "3-pt" in text or "three-point" in text):
+            m = re.search(r"(\d+)-foot", text)
+            if m and int(m.group(1)) >= 28:
+                pts += 1.5
+            if p >= 4 and t <= 120 and abs(margin_before) <= 5:
+                pts += 2
+        if h is not None and a is not None:
+            h, a = int(h), int(a)
+            if scoring and p >= 4 and t <= 10:
+                # tied or took the lead with the shot
+                new_margin = h - a
+                if (margin_before <= 0 < new_margin) or (margin_before >= 0 > new_margin) or \
+                        (new_margin == 0 and margin_before != 0):
+                    pts += 4
+            dh, da = h - prev_h, a - prev_a
+            if dh > 0 and da == 0:
+                team = "h"
+            elif da > 0 and dh == 0:
+                team = "a"
+            else:
+                team = None
+            if team:
+                if team == run_team:
+                    run_pts += dh or da
+                else:
+                    run_team, run_pts = team, dh or da
+                if run_pts >= 12 and (dh or da) and run_pts - (dh or da) < 12:
+                    pts += 1.5  # count each run once, when it reaches 12
+            elif dh or da:
+                run_team, run_pts = None, 0
+            prev_h, prev_a = h, a
+            margin_before = h - a
+    return clamp(pts / HIGHLIGHT_CAP), pts
+
+
 def analyze_box(summary, fav_team_codes):
     best, fav_val, fav_names = 0.0, 0.0, []
     played = {}
@@ -171,7 +235,7 @@ def analyze_box(summary, fav_team_codes):
                 name = ath["athlete"].get("displayName", "")
                 played[team["team"].get("abbreviation")].add(norm(name))
                 if norm(name) in favs and mins >= 15:
-                    fav_fit = 0.2 + 0.8 * clamp((gs - 10) / 25)
+                    fav_fit = 0.4 + 0.6 * clamp((gs - 10) / 25)
                     fav_val = max(fav_val, fav_fit)
                     fav_names.append(name)
     return {"star": clamp((best - 20) / 25), "favorites": fav_val, "fav_names": fav_names, "played": played}
@@ -218,12 +282,12 @@ def injury_share(competitors, played):
     return (missing / total if total else 0.0), missing, total
 
 
-def score_game(ev):
+def score_game(ev, summary=None):
     comp = ev["competitions"][0]["competitors"]
     home = next(c for c in comp if c["homeAway"] == "home")
     away = next(c for c in comp if c["homeAway"] == "away")
     home_won = num(home.get("score")) > num(away.get("score"))
-    summary = get(f"{BASE}/summary?event={ev['id']}")
+    summary = summary or get(f"{BASE}/summary?event={ev['id']}")
     codes = {home["team"]["abbreviation"], away["team"]["abbreviation"]} & set(FAV_TEAMS)
     box = analyze_box(summary, codes)
     pbp = analyze_pbp(summary.get("plays", []), home_won)
@@ -234,9 +298,12 @@ def score_game(ev):
     clutch = 0.6 * pbp["clutch"] + 0.4 * (1 - clamp(pbp["margin"] / 15))
     parts = {"clutch": clutch, "comeback": pbp["comeback"], "lead_changes": pbp["lead_changes"],
              "star": box["star"], "favorites": box["favorites"], "team_quality": team_quality(recs)}
-    total = sum(WEIGHTS[k] * v for k, v in parts.items())
+    parts["highlights"], raw_highlights = analyze_highlights(summary.get("plays", []))  # info only, not in the score
+    total = sum(WEIGHTS[k] * parts[k] for k in WEIGHTS)
     share, missing, qualifying = injury_share(comp, box["played"])
     parts["major_injuries"] = share
+    parts["highlight_points"] = raw_highlights
+    parts["key_out"], parts["key_total"] = missing, qualifying
     total = max(0.0, total - INJURY_PENALTY * share)
     tags = []
     if pbp["periods"] > 4: tags.append("Overtime")
@@ -248,9 +315,88 @@ def score_game(ev):
     if missing: tags.append(f"{missing} key player{'s' if missing > 1 else ''} out")
     for n in dict.fromkeys(box["fav_names"]): tags.append(f"{n} played")
     when = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ET)
-    return {"score": round(total), "tags": tags, "parts": parts,
+    return {"id": str(ev["id"]), "iso": when.date().isoformat(), "score": round(total), "tags": tags, "parts": parts,
             "away": away["team"]["displayName"], "home": home["team"]["displayName"],
             "date": when.strftime("%a, %b %-d")}
+
+
+def event_from_summary(summary, gid):
+    """Minimal scoreboard-style event rebuilt from a game summary (for rating games not scored yet)."""
+    hdr = summary["header"]["competitions"][0]
+    comps = []
+    for c in hdr["competitors"]:
+        recs = c.get("records") or [{"type": "total", "summary": r.get("summary") or r.get("displayValue")}
+                                    for r in c.get("record", []) if r.get("type") == "total"]
+        comps.append({"homeAway": c["homeAway"], "score": c.get("score"), "team": c["team"], "records": recs})
+    return {"id": str(gid), "date": hdr["date"], "competitions": [{"competitors": comps}]}
+
+
+def load_json(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def save_json(path, obj):
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text(json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def record_games(results):
+    """Keep every scored game's full breakdown (not just the top 5) so ratings can be compared later."""
+    games = load_json(DATA / "games.json", {})
+    for r in results:
+        games[r["id"]] = {k: r[k] for k in ("id", "iso", "date", "away", "home", "score", "tags", "parts")}
+    save_json(DATA / "games.json", games)
+    return games
+
+
+def ensure_game(gid, games):
+    if gid not in games:
+        summary = get(f"{BASE}/summary?event={gid}")
+        r = score_game(event_from_summary(summary, gid), summary)
+        if not r:
+            raise SystemExit(f"Could not score game {gid} (no play-by-play).")
+        games[gid] = {k: r[k] for k in ("id", "iso", "date", "away", "home", "score", "tags", "parts")}
+    return games[gid]
+
+
+RATE_RE = re.compile(r"^RATE (\d{6,12}) (10|\d(?:\.5)?)$")
+
+
+def rate_links(gid, label="Watched it? Rate it"):
+    chips = "".join(
+        f'<a href="https://github.com/{REPO}/issues/new?labels=rating&title=RATE+{gid}+{n}'
+        f'&body=Press+%22Submit+new+issue%22+to+save+this+rating." target="_blank" rel="noopener">{n}</a>'
+        for n in range(1, 11))
+    return f'<details class="rate"><summary>{label}</summary><div class="chips">{chips}</div></details>'
+
+
+def apply_rating(title):
+    m = RATE_RE.match((title or "").strip())
+    if not m:
+        raise SystemExit(f"Not a valid rating title: {title!r} (expected 'RATE <gameId> <0-10>')")
+    gid, rating = m.group(1), float(m.group(2))
+    if not 0 <= rating <= 10:
+        raise SystemExit("Rating must be 0-10")
+    games = load_json(DATA / "games.json", {})
+    ensure_game(gid, games)
+    save_json(DATA / "games.json", games)
+    ratings = load_json(DATA / "ratings.json", {})
+    ratings[gid] = {"rating": rating, "rated_at": datetime.now(ET).isoformat(timespec="seconds")}
+    save_json(DATA / "ratings.json", ratings)
+    print(f"Saved rating {rating} for {games[gid]['away']} at {games[gid]['home']}")
+
+
+def pearson(xs, ys):
+    n = len(xs)
+    if n < 3:
+        return None
+    mx, my = sum(xs) / n, sum(ys) / n
+    sx = math.sqrt(sum((x - mx) ** 2 for x in xs))
+    sy = math.sqrt(sum((y - my) ** 2 for y in ys))
+    return None if sx == 0 or sy == 0 else sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / (sx * sy)
 
 
 def finished_games(days_back):
@@ -285,6 +431,15 @@ li{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:1px 10
 .empty{color:var(--mute)}
 .past{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px}
 .tag{display:inline-block;font:600 12px Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--bg);background:var(--accent);border-radius:4px;padding:1px 7px;margin-left:8px;vertical-align:middle}
+.rate{margin-top:10px;font-size:14px}.rate summary{cursor:pointer;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips a{display:inline-block;min-width:34px;text-align:center;border:1px solid var(--line);border-radius:6px;padding:3px 0}
+.stats{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin-bottom:16px;font-size:15px}
+.stats b{color:var(--accent)}
+.mine b{display:block;font:700 40px/1 'Barlow Condensed',sans-serif}.mine small{color:var(--mute);font-size:12px}
+table.brk{border-collapse:collapse;font-size:13px;margin-top:6px;width:100%}
+.brk th,.brk td{text-align:right;padding:2px 8px;border-bottom:1px solid var(--line)}.brk th:first-child,.brk td:first-child{text-align:left}
+.brk .info td{color:var(--mute);font-style:italic}
 .past h3{font:700 24px/1.1 'Barlow Condensed',sans-serif;margin:0}.past p{margin:4px 0 8px;color:var(--mute);font-size:14px}
 .past ol{margin:0 0 10px;padding-left:20px;font-size:15px}
 @media(max-width:480px){article{grid-template-columns:32px 1fr;}.score{grid-column:2;text-align:left}.score b{display:inline;font-size:28px}}
@@ -309,7 +464,7 @@ def render(items, window, run_date, nav, heading="Worth watching", days=None):
         tags = "".join(f"<li>{html.escape(t)}</li>" for t in it["tags"]) if SHOW_REASONS else ""
         cards.append(f"""<article><div class="rank">{i}</div><div class="body">
 <h2>{html.escape(it['away'])} <span>at</span> {html.escape(it['home'])}</h2>
-<p class="date">{html.escape(it['date'])}</p><ul>{tags}</ul></div>
+<p class="date">{html.escape(it['date'])}</p><ul>{tags}</ul>{rate_links(it['id']) if it.get('id') else ''}</div>
 <div class="score" aria-label="Watch score {it['score']} out of 100"><b>{it['score']}</b><small>watch score</small></div></article>""")
     body = "\n".join(cards) or "<p class='empty'>No finished games in this window yet.</p>"
     span = f"the last {days} days ({html.escape(window)})" if days else html.escape(window)
@@ -326,7 +481,7 @@ def render_past(entries):
 <p>Games from {html.escape(e['window'])}</p><ol>{games}</ol></div>""")
     body = "\n".join(blocks) or "<p class='empty'>Nothing archived yet. The first one appears after the next run.</p>"
     return page("Past precaps", "Past precaps", "Every earlier edition, newest first. Still spoiler-free.",
-                '<a href="index.html">&larr; Latest</a>', body)
+                '<a href="index.html">&larr; Latest</a><a href="watched.html">Watched</a>', body)
 
 
 def save_archive(top, window, today, kind="precap"):
@@ -336,18 +491,74 @@ def save_archive(top, window, today, kind="precap"):
     day = today.strftime("%Y-%m-%d")
     monthly = kind == "monthly"
     stem = f"monthly-{day}" if monthly else day
-    nav = '<a href="../index.html">&larr; Latest</a><a href="../past.html">All past precaps</a>'
+    nav = '<a href="../index.html">&larr; Latest</a><a href="../past.html">All past precaps</a><a href="../watched.html">Watched</a>'
     heading = f"Monthly digest, {today.strftime('%b %-d')}" if monthly else f"Precap, {today.strftime('%b %-d')}"
     (arch / f"{stem}.html").write_text(
         render(top, window, today, nav, heading=heading, days=MONTHLY_DAYS if monthly else None), encoding="utf-8")
     label = today.strftime("%A, %b %-d, %Y")
     meta = {"run_date": day, "file": stem, "kind": kind, "label": ("Monthly digest: " if monthly else "") + label,
             "window": window,
-            "items": [{k: g[k] for k in ("away", "home", "date", "score", "tags")} for g in top]}
+            "items": [{k: g[k] for k in ("id", "away", "home", "date", "score", "tags")} for g in top]}
     (arch / f"{stem}.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     entries = [json.loads(p.read_text(encoding="utf-8")) for p in arch.glob("*.json")]
     entries.sort(key=lambda e: (e["run_date"], e.get("kind") == "monthly"), reverse=True)
     Path("docs/past.html").write_text(render_past(entries), encoding="utf-8")
+
+
+def build_watched():
+    games = load_json(DATA / "games.json", {})
+    ratings = load_json(DATA / "ratings.json", {})
+    rows = []
+    for gid, rt in ratings.items():
+        try:
+            g = ensure_game(gid, games)
+        except Exception as e:
+            print(f"skip rated game {gid}: {e!r}", file=sys.stderr)
+            continue
+        rows.append((g, rt["rating"]))
+    save_json(DATA / "games.json", games)
+    rows.sort(key=lambda r: r[0]["iso"], reverse=True)
+
+    stats = "No ratings yet. Open a precap, tap &ldquo;Watched it? Rate it&rdquo; on a game, then submit the issue."
+    if rows:
+        rs, ss = [r for _, r in rows], [g["score"] for g, _ in rows]
+        corr = pearson(rs, ss)
+        gaps = sorted(rows, key=lambda r: abs(r[1] * 10 - r[0]["score"]), reverse=True)[:2]
+        stats = (f"<b>{len(rows)}</b> games rated, average <b>{sum(rs) / len(rs):.1f}</b>/10. "
+                 + (f"Correlation between your rating and the watch score: <b>{corr:+.2f}</b> (1 = they agree perfectly). "
+                    if corr is not None else "Rate at least 3 games to see how well the scores agree. ")
+                 + "Biggest disagreements: " + "; ".join(
+                     f"{html.escape(g['away'])} at {html.escape(g['home'])} (you {r:g}/10, score {g['score']})"
+                     for g, r in gaps) + ".")
+    labels = {"clutch": "Clutch finish", "comeback": "Comeback", "lead_changes": "Lead changes", "star": "Star performance",
+              "favorites": "Your favorites", "team_quality": "Team quality"}
+    cards = []
+    for g, rating in rows:
+        p = g["parts"]
+        trs = "".join(f"<tr><td>{labels[k]}</td><td>{WEIGHTS[k]}</td><td>{p[k]:.2f}</td><td>{WEIGHTS[k] * p[k]:+.1f}</td></tr>"
+                      for k in WEIGHTS)
+        pen = INJURY_PENALTY * p.get("major_injuries", 0)
+        trs += (f"<tr><td>Major injuries ({p.get('key_out', 0)} of {p.get('key_total', 0)} out)</td><td>&minus;{INJURY_PENALTY}</td>"
+                f"<td>{p.get('major_injuries', 0):.2f}</td><td>{-pen:+.1f}</td></tr>")
+        trs += (f"<tr class='info'><td>Highlights (not in score)</td><td>&ndash;</td><td>{p.get('highlights', 0):.2f}</td>"
+                f"<td>{p.get('highlight_points', 0):g} pts</td></tr>")
+        cards.append(f"""<article><div class="mine score"><b>{rating:g}</b><small>your rating</small></div><div class="body">
+<h2>{html.escape(g['away'])} <span>at</span> {html.escape(g['home'])}</h2><p class="date">{html.escape(g['date'])}</p>
+<details><summary>Score breakdown</summary><table class="brk"><tr><th>Factor</th><th>Weight</th><th>Raw</th><th>Points</th></tr>{trs}</table></details>
+{rate_links(g['id'], 'Change rating')}</div>
+<div class="score" aria-label="Watch score {g['score']}"><b>{g['score']}</b><small>watch score</small></div></article>""")
+    rated = set(ratings)
+    recent = sorted((g for g in games.values() if g["id"] not in rated), key=lambda g: g["iso"], reverse=True)[:60]
+    more = "".join(f"<p><b>{html.escape(g['date'])}</b>: {html.escape(g['away'])} at {html.escape(g['home'])}"
+                   f"{rate_links(g['id'], 'Rate')}</p>" for g in recent)
+    extra = (f"<details class='rate'><summary>Rate another game I watched ({len(recent)} recent)</summary>{more}</details>"
+             if recent else "")
+    body = f"<div class='stats'>{stats}</div>" + "\n".join(cards) + extra
+    nav = '<a href="index.html">&larr; Latest</a><a href="past.html">Past precaps</a>'
+    Path("docs/watched.html").write_text(
+        page("Watched games", "Watched", "Games you rated, next to the score the precap gave them.", nav, body),
+        encoding="utf-8")
+    print(f"watched page: {len(rows)} rated games")
 
 
 def main(monthly=False):
@@ -365,6 +576,7 @@ def main(monthly=False):
             results.append(r)
     if games and not results:
         sys.exit("Found games but could not score any; leaving the existing page untouched.")
+    record_games(results)
     results.sort(key=lambda r: r["score"], reverse=True)
     top = results[:top_n]
     today = datetime.now(ET).date()
@@ -374,7 +586,7 @@ def main(monthly=False):
         save_archive(top, window, today, kind="monthly")
     else:
         Path("docs/index.html").write_text(
-            render(top, window, today, '<a href="past.html">Past precaps &rarr;</a>'), encoding="utf-8")
+            render(top, window, today, '<a href="past.html">Past precaps &rarr;</a><a href="watched.html">Watched</a>'), encoding="utf-8")
         save_archive(top, window, today)
         json.dump(results, open("docs/debug.json", "w"), indent=1)  # for tuning; contains spoilers
     print(f"{len(games)} games found, {len(results)} scored, wrote top {len(top)} ({'monthly' if monthly else 'precap'})")
@@ -383,4 +595,13 @@ def main(monthly=False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--monthly", action="store_true", help="30-day digest, top 10, saved to the archive only")
-    main(monthly=ap.parse_args().monthly)
+    ap.add_argument("--watched", action="store_true", help="rebuild the Watched page from data/ratings.json")
+    ap.add_argument("--rate-from-title", metavar="TITLE", help="apply 'RATE <gameId> <0-10>' and rebuild Watched")
+    args = ap.parse_args()
+    if args.rate_from_title is not None:
+        apply_rating(args.rate_from_title)
+        build_watched()
+    elif args.watched:
+        build_watched()
+    else:
+        main(monthly=args.monthly)

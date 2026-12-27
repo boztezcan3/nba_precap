@@ -1,283 +1,129 @@
 [
  {
-  "score": 42,
-  "tags": [
-   "Overtime",
-   "Clutch finish",
-   "Big comeback",
-   "Back and forth",
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.8937000000000002,
-   "comeback": 0.6,
-   "lead_changes": 1.0,
-   "star": 0.08400000000000006,
-   "favorites": 0.0,
-   "team_quality": 0.5937500000000001,
-   "major_injuries": 0.25
-  },
-  "away": "Portland Trail Blazers",
-  "home": "Boston Celtics",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 40,
-  "tags": [
-   "Big comeback",
-   "Nikola Jokic played",
-   "Luka Doncic played"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.5,
-   "lead_changes": 0.2,
-   "star": 0.5879999999999999,
-   "favorites": 0.43360000000000004,
-   "team_quality": 0.6171052631578948,
-   "major_injuries": 0.0
-  },
-  "away": "Denver Nuggets",
-  "home": "Los Angeles Lakers",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 33,
+  "id": "401909097",
+  "iso": "2026-12-25",
+  "score": 57,
   "tags": [
    "Clutch finish",
-   "Back and forth",
-   "Monster individual night",
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.7223999999999999,
-   "comeback": 0.15,
-   "lead_changes": 0.9333333333333333,
-   "star": 0.7080000000000001,
-   "favorites": 0.0,
-   "team_quality": 0.17980769230769234,
-   "major_injuries": 0.5
-  },
-  "away": "Dallas Mavericks",
-  "home": "Sacramento Kings",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 27,
-  "tags": [
-   "Big comeback",
    "1 key player out",
    "Victor Wembanyama played"
   ],
   "parts": {
-   "clutch": 0.3953333333333334,
-   "comeback": 0.75,
+   "clutch": 0.8986666666666667,
+   "comeback": 0.35,
    "lead_changes": 0.06666666666666667,
-   "star": 0.0,
-   "favorites": 0.4784,
-   "team_quality": 0.3785714285714286,
-   "major_injuries": 0.3333333333333333
+   "star": 0.39599999999999996,
+   "favorites": 0.8775999999999999,
+   "team_quality": 0.5367980714690868,
+   "highlights": 1.0,
+   "major_injuries": 0.25,
+   "highlight_points": 24.5,
+   "key_out": 1,
+   "key_total": 4
   },
   "away": "San Antonio Spurs",
-  "home": "Brooklyn Nets",
-  "date": "Wed, Dec 23"
+  "home": "New York Knicks",
+  "date": "Fri, Dec 25"
  },
  {
-  "score": 23,
-  "tags": [],
-  "parts": {
-   "clutch": 0.4806666666666667,
-   "comeback": 0.25,
-   "lead_changes": 0.3333333333333333,
-   "star": 0.28000000000000014,
-   "favorites": 0.0,
-   "team_quality": 0.11250000000000002,
-   "major_injuries": 0.0
-  },
-  "away": "Golden State Warriors",
-  "home": "LA Clippers",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 21,
+  "id": "401909101",
+  "iso": "2026-12-25",
+  "score": 46,
   "tags": [
-   "Back and forth"
+   "Nikola Jokic played"
+  ],
+  "parts": {
+   "clutch": 0.18666666666666668,
+   "comeback": 0.4,
+   "lead_changes": 0.3333333333333333,
+   "star": 0.3680000000000001,
+   "favorites": 0.8608,
+   "team_quality": 0.40173545966228896,
+   "highlights": 1.0,
+   "major_injuries": 0.0,
+   "highlight_points": 15.5,
+   "key_out": 0,
+   "key_total": 3
+  },
+  "away": "Denver Nuggets",
+  "home": "Golden State Warriors",
+  "date": "Fri, Dec 25"
+ },
+ {
+  "id": "401909099",
+  "iso": "2026-12-25",
+  "score": 35,
+  "tags": [
+   "Big comeback",
+   "Contenders",
+   "2 key players out",
+   "LeBron James played"
   ],
   "parts": {
    "clutch": 0.0,
-   "comeback": 0.2,
-   "lead_changes": 0.6666666666666666,
-   "star": 0.24399999999999977,
-   "favorites": 0.0,
-   "team_quality": 0.38125000000000003,
-   "major_injuries": 0.0
+   "comeback": 0.75,
+   "lead_changes": 0.2,
+   "star": 0.12799999999999997,
+   "favorites": 0.7168000000000001,
+   "team_quality": 0.7042682926829269,
+   "highlights": 1.0,
+   "major_injuries": 0.4,
+   "highlight_points": 35.5,
+   "key_out": 2,
+   "key_total": 5
   },
-  "away": "Chicago Bulls",
-  "home": "Miami Heat",
-  "date": "Wed, Dec 23"
+  "away": "Philadelphia 76ers",
+  "home": "Los Angeles Lakers",
+  "date": "Fri, Dec 25"
  },
  {
-  "score": 21,
+  "id": "401909100",
+  "iso": "2026-12-25",
+  "score": 24,
   "tags": [
-   "2 key players out",
-   "Alperen Sengun played"
+   "Big comeback",
+   "Back and forth",
+   "3 key players out"
+  ],
+  "parts": {
+   "clutch": 0.30293333333333333,
+   "comeback": 0.6,
+   "lead_changes": 1.0,
+   "star": 0.5480000000000002,
+   "favorites": 0.0,
+   "team_quality": 0.5283101045296168,
+   "highlights": 1.0,
+   "major_injuries": 0.75,
+   "highlight_points": 25.0,
+   "key_out": 3,
+   "key_total": 4
+  },
+  "away": "Oklahoma City Thunder",
+  "home": "Minnesota Timberwolves",
+  "date": "Fri, Dec 25"
+ },
+ {
+  "id": "401909098",
+  "iso": "2026-12-25",
+  "score": 23,
+  "tags": [
+   "Contenders"
   ],
   "parts": {
    "clutch": 0.0,
    "comeback": 0.1,
-   "lead_changes": 0.06666666666666667,
-   "star": 0.06399999999999992,
-   "favorites": 0.5711999999999999,
-   "team_quality": 0.6812499999999999,
-   "major_injuries": 0.3333333333333333
-  },
-  "away": "Houston Rockets",
-  "home": "Philadelphia 76ers",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 20,
-  "tags": [],
-  "parts": {
-   "clutch": 0.05333333333333332,
-   "comeback": 0.25,
-   "lead_changes": 0.2,
-   "star": 0.22400000000000006,
-   "favorites": 0.4,
-   "team_quality": 0.11250000000000002,
-   "major_injuries": 0.0
-  },
-  "away": "Utah Jazz",
-  "home": "New York Knicks",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 13,
-  "tags": [
-   "Back and forth",
-   "2 key players out"
-  ],
-  "parts": {
-   "clutch": 0.23266666666666666,
-   "comeback": 0.25,
-   "lead_changes": 0.8,
-   "star": 0.3,
-   "favorites": 0.4,
-   "team_quality": 0.213109756097561,
-   "major_injuries": 1.0
-  },
-  "away": "Minnesota Timberwolves",
-  "home": "Milwaukee Bucks",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 11,
-  "tags": [
-   "Back and forth",
-   "2 key players out"
-  ],
-  "parts": {
-   "clutch": 0.3473333333333334,
-   "comeback": 0.15,
-   "lead_changes": 0.6666666666666666,
-   "star": 0.34399999999999975,
+   "lead_changes": 0.13333333333333333,
+   "star": 0.3559999999999999,
    "favorites": 0.0,
-   "team_quality": 0.13125000000000003,
-   "major_injuries": 0.6666666666666666
+   "team_quality": 0.7042682926829269,
+   "highlights": 1.0,
+   "major_injuries": 0.0,
+   "highlight_points": 19.5,
+   "key_out": 0,
+   "key_total": 4
   },
-  "away": "Oklahoma City Thunder",
-  "home": "New Orleans Pelicans",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 11,
-  "tags": [
-   "Big comeback",
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.95,
-   "lead_changes": 0.06666666666666667,
-   "star": 0.09200000000000003,
-   "favorites": 0.0,
-   "team_quality": 0.2875000000000001,
-   "major_injuries": 0.3333333333333333
-  },
-  "away": "Indiana Pacers",
-  "home": "Phoenix Suns",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 8,
-  "tags": [
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.05333333333333332,
-   "comeback": 0.2,
-   "lead_changes": 0.4,
-   "star": 0.10799999999999997,
-   "favorites": 0.0,
-   "team_quality": 0.15548780487804886,
-   "major_injuries": 0.2
-  },
-  "away": "Cleveland Cavaliers",
-  "home": "Washington Wizards",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 0,
-  "tags": [
-   "3 key players out"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.0,
-   "lead_changes": 0.0,
-   "star": 0.24799999999999997,
-   "favorites": 0.0,
-   "team_quality": 0.5298076923076924,
-   "major_injuries": 1.0
-  },
-  "away": "Detroit Pistons",
-  "home": "Atlanta Hawks",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 0,
-  "tags": [
-   "1 key player out"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.15,
-   "lead_changes": 0.26666666666666666,
-   "star": 0.32400000000000007,
-   "favorites": 0.0,
-   "team_quality": 0.22756410256410256,
-   "major_injuries": 1.0
-  },
-  "away": "Charlotte Hornets",
-  "home": "Orlando Magic",
-  "date": "Wed, Dec 23"
- },
- {
-  "score": 0,
-  "tags": [
-   "2 key players out"
-  ],
-  "parts": {
-   "clutch": 0.0,
-   "comeback": 0.0,
-   "lead_changes": 0.0,
-   "star": 0.12400000000000005,
-   "favorites": 0.0,
-   "team_quality": 0.3330357142857143,
-   "major_injuries": 1.0
-  },
-  "away": "Toronto Raptors",
-  "home": "Memphis Grizzlies",
-  "date": "Wed, Dec 23"
+  "away": "Miami Heat",
+  "home": "Boston Celtics",
+  "date": "Fri, Dec 25"
  }
 ]

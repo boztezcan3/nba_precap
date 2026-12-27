@@ -1,0 +1,66 @@
+{
+ "run_date": "2026-12-26",
+ "file": "2026-12-26",
+ "kind": "precap",
+ "label": "Saturday, Dec 26, 2026",
+ "window": "Dec 24 to Dec 25",
+ "items": [
+  {
+   "id": "401909097",
+   "away": "San Antonio Spurs",
+   "home": "New York Knicks",
+   "date": "Fri, Dec 25",
+   "score": 57,
+   "tags": [
+    "Clutch finish",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401909101",
+   "away": "Denver Nuggets",
+   "home": "Golden State Warriors",
+   "date": "Fri, Dec 25",
+   "score": 46,
+   "tags": [
+    "Nikola Jokic played"
+   ]
+  },
+  {
+   "id": "401909099",
+   "away": "Philadelphia 76ers",
+   "home": "Los Angeles Lakers",
+   "date": "Fri, Dec 25",
+   "score": 35,
+   "tags": [
+    "Big comeback",
+    "Contenders",
+    "2 key players out",
+    "LeBron James played"
+   ]
+  },
+  {
+   "id": "401909100",
+   "away": "Oklahoma City Thunder",
+   "home": "Minnesota Timberwolves",
+   "date": "Fri, Dec 25",
+   "score": 24,
+   "tags": [
+    "Big comeback",
+    "Back and forth",
+    "3 key players out"
+   ]
+  },
+  {
+   "id": "401909098",
+   "away": "Miami Heat",
+   "home": "Boston Celtics",
+   "date": "Fri, Dec 25",
+   "score": 23,
+   "tags": [
+    "Contenders"
+   ]
+  }
+ ]
+}

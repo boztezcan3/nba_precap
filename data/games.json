@@ -1,0 +1,129 @@
+{
+ "401909097": {
+  "id": "401909097",
+  "iso": "2026-12-25",
+  "date": "Fri, Dec 25",
+  "away": "San Antonio Spurs",
+  "home": "New York Knicks",
+  "score": 57,
+  "tags": [
+   "Clutch finish",
+   "1 key player out",
+   "Victor Wembanyama played"
+  ],
+  "parts": {
+   "clutch": 0.8986666666666667,
+   "comeback": 0.35,
+   "lead_changes": 0.06666666666666667,
+   "star": 0.39599999999999996,
+   "favorites": 0.8775999999999999,
+   "team_quality": 0.5367980714690868,
+   "highlights": 1.0,
+   "major_injuries": 0.25,
+   "highlight_points": 24.5,
+   "key_out": 1,
+   "key_total": 4
+  }
+ },
+ "401909098": {
+  "id": "401909098",
+  "iso": "2026-12-25",
+  "date": "Fri, Dec 25",
+  "away": "Miami Heat",
+  "home": "Boston Celtics",
+  "score": 23,
+  "tags": [
+   "Contenders"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.1,
+   "lead_changes": 0.13333333333333333,
+   "star": 0.3559999999999999,
+   "favorites": 0.0,
+   "team_quality": 0.7042682926829269,
+   "highlights": 1.0,
+   "major_injuries": 0.0,
+   "highlight_points": 19.5,
+   "key_out": 0,
+   "key_total": 4
+  }
+ },
+ "401909099": {
+  "id": "401909099",
+  "iso": "2026-12-25",
+  "date": "Fri, Dec 25",
+  "away": "Philadelphia 76ers",
+  "home": "Los Angeles Lakers",
+  "score": 35,
+  "tags": [
+   "Big comeback",
+   "Contenders",
+   "2 key players out",
+   "LeBron James played"
+  ],
+  "parts": {
+   "clutch": 0.0,
+   "comeback": 0.75,
+   "lead_changes": 0.2,
+   "star": 0.12799999999999997,
+   "favorites": 0.7168000000000001,
+   "team_quality": 0.7042682926829269,
+   "highlights": 1.0,
+   "major_injuries": 0.4,
+   "highlight_points": 35.5,
+   "key_out": 2,
+   "key_total": 5
+  }
+ },
+ "401909100": {
+  "id": "401909100",
+  "iso": "2026-12-25",
+  "date": "Fri, Dec 25",
+  "away": "Oklahoma City Thunder",
+  "home": "Minnesota Timberwolves",
+  "score": 24,
+  "tags": [
+   "Big comeback",
+   "Back and forth",
+   "3 key players out"
+  ],
+  "parts": {
+   "clutch": 0.30293333333333333,
+   "comeback": 0.6,
+   "lead_changes": 1.0,
+   "star": 0.5480000000000002,
+   "favorites": 0.0,
+   "team_quality": 0.5283101045296168,
+   "highlights": 1.0,
+   "major_injuries": 0.75,
+   "highlight_points": 25.0,
+   "key_out": 3,
+   "key_total": 4
+  }
+ },
+ "401909101": {
+  "id": "401909101",
+  "iso": "2026-12-25",
+  "date": "Fri, Dec 25",
+  "away": "Denver Nuggets",
+  "home": "Golden State Warriors",
+  "score": 46,
+  "tags": [
+   "Nikola Jokic played"
+  ],
+  "parts": {
+   "clutch": 0.18666666666666668,
+   "comeback": 0.4,
+   "lead_changes": 0.3333333333333333,
+   "star": 0.3680000000000001,
+   "favorites": 0.8608,
+   "team_quality": 0.40173545966228896,
+   "highlights": 1.0,
+   "major_injuries": 0.0,
+   "highlight_points": 15.5,
+   "key_out": 0,
+   "key_total": 3
+  }
+ }
+}

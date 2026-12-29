@@ -1,0 +1,66 @@
+{
+ "run_date": "2026-12-29",
+ "file": "2026-12-29",
+ "kind": "precap",
+ "label": "Tuesday, Dec 29, 2026",
+ "window": "Dec 27 to Dec 28",
+ "items": [
+  {
+   "id": "401910195",
+   "away": "Oklahoma City Thunder",
+   "home": "Houston Rockets",
+   "date": "Sun, Dec 27",
+   "score": 35,
+   "tags": [
+    "3 key players out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "id": "401910200",
+   "away": "Utah Jazz",
+   "home": "Sacramento Kings",
+   "date": "Sun, Dec 27",
+   "score": 32,
+   "tags": [
+    "Clutch finish",
+    "Back and forth"
+   ]
+  },
+  {
+   "id": "401910205",
+   "away": "Philadelphia 76ers",
+   "home": "LA Clippers",
+   "date": "Sun, Dec 27",
+   "score": 32,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "Back and forth",
+    "Monster individual night",
+    "3 key players out"
+   ]
+  },
+  {
+   "id": "401910197",
+   "away": "Charlotte Hornets",
+   "home": "Miami Heat",
+   "date": "Sun, Dec 27",
+   "score": 29,
+   "tags": [
+    "Big comeback"
+   ]
+  },
+  {
+   "id": "401910210",
+   "away": "Minnesota Timberwolves",
+   "home": "Denver Nuggets",
+   "date": "Mon, Dec 28",
+   "score": 27,
+   "tags": [
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  }
+ ]
+}

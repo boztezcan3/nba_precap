@@ -1,0 +1,68 @@
+{
+ "run_date": "2026-12-31",
+ "file": "2026-12-31",
+ "kind": "precap",
+ "label": "Thursday, Dec 31, 2026",
+ "window": "Dec 29 to Dec 30",
+ "items": [
+  {
+   "id": "401910219",
+   "away": "Houston Rockets",
+   "home": "Los Angeles Lakers",
+   "date": "Tue, Dec 29",
+   "score": 55,
+   "tags": [
+    "Contenders",
+    "Alperen Sengun played",
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "id": "401910223",
+   "away": "Philadelphia 76ers",
+   "home": "Phoenix Suns",
+   "date": "Wed, Dec 30",
+   "score": 37,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "2 key players out"
+   ]
+  },
+  {
+   "id": "401910225",
+   "away": "Houston Rockets",
+   "home": "Golden State Warriors",
+   "date": "Wed, Dec 30",
+   "score": 36,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "3 key players out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "id": "401910211",
+   "away": "Chicago Bulls",
+   "home": "Atlanta Hawks",
+   "date": "Tue, Dec 29",
+   "score": 27,
+   "tags": [
+    "Clutch finish",
+    "Big comeback",
+    "1 key player out"
+   ]
+  },
+  {
+   "id": "401910224",
+   "away": "New York Knicks",
+   "home": "Utah Jazz",
+   "date": "Wed, Dec 30",
+   "score": 26,
+   "tags": [
+    "Clutch finish"
+   ]
+  }
+ ]
+}

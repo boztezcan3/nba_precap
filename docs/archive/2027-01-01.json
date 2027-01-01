@@ -1,0 +1,69 @@
+{
+ "run_date": "2027-01-01",
+ "file": "2027-01-01",
+ "kind": "precap",
+ "label": "Friday, Jan 1, 2027",
+ "window": "Dec 30 to Dec 31",
+ "items": [
+  {
+   "id": "401910232",
+   "away": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans",
+   "date": "Thu, Dec 31",
+   "score": 44,
+   "tags": [
+    "Luka Doncic played"
+   ]
+  },
+  {
+   "id": "401910226",
+   "away": "San Antonio Spurs",
+   "home": "Charlotte Hornets",
+   "date": "Thu, Dec 31",
+   "score": 37,
+   "tags": [
+    "Big comeback",
+    "Back and forth",
+    "1 key player out",
+    "Victor Wembanyama played"
+   ]
+  },
+  {
+   "id": "401910223",
+   "away": "Philadelphia 76ers",
+   "home": "Phoenix Suns",
+   "date": "Wed, Dec 30",
+   "score": 37,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "2 key players out"
+   ]
+  },
+  {
+   "id": "401910225",
+   "away": "Houston Rockets",
+   "home": "Golden State Warriors",
+   "date": "Wed, Dec 30",
+   "score": 36,
+   "tags": [
+    "Clutch finish",
+    "Back and forth",
+    "3 key players out",
+    "Alperen Sengun played"
+   ]
+  },
+  {
+   "id": "401910230",
+   "away": "Denver Nuggets",
+   "home": "Minnesota Timberwolves",
+   "date": "Thu, Dec 31",
+   "score": 33,
+   "tags": [
+    "Back and forth",
+    "1 key player out",
+    "Nikola Jokic played"
+   ]
+  }
+ ]
+}
